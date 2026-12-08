@@ -69,6 +69,8 @@ Final Grade: **10/10**
 - Compared predictive model performance using Root Mean Square Error (RMSE) and other statistical evaluation metrics.
 - Explored machine learning approaches for resource management in wireless communication networks.
 
+🔗 [Project Repository](https://github.com/kostasmpes/machine-learning-resource-management-wireless-networks) · [Thesis PDF](https://github.com/kostasmpes/machine-learning-resource-management-wireless-networks/blob/main/thesis/Bachelors_Thesis.pdf)
+
 ### Master's Degree — Internet of Things and Next-Generation Networks
 
 **University of the Aegean**
@@ -82,6 +84,8 @@ Final Grade: **10/10**
 - Investigated the integration of wireless communication and radar sensing technologies in next-generation 6G networks.
 - Studied JCAS/ISAC, MIMO, OFDM, and OTFS technologies and architectures.
 - Explored applications of integrated communication and sensing in IoT and Unmanned Aerial Vehicle (UAV) systems.
+
+🔗 [Project Repository](https://github.com/kostasmpes/jcas-6g-joint-communication-sensing) · [Thesis PDF](https://github.com/kostasmpes/jcas-6g-joint-communication-sensing/blob/main/Μεταπτυχιακή%20Διατριβή.pdf)
 
 ---
 
